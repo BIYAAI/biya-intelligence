@@ -5,39 +5,53 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#101225">
-
     <title>Biya Intelligence</title>
-
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <div class="container">
+<div class="container">
 
-        <header class="header">
-            <div class="logo">BIYA</div>
-            <div>
-                <h2>Biya Intelligence</h2>
-                <p class="subtitle">Your intelligent AI assistant</p>
-            </div>
-        </header>
+    <header class="header">
+        <div class="logo">BI</div>
+        <div>
+            <h2>Biya Intelligence</h2>
+            <p class="subtitle">Your intelligent AI assistant</p>
+        </div>
+        <button id="newChat">+ New Chat</button>
+    </header>
 
-        <main class="main">
+    <main class="main" id="chatArea">
 
+        <div id="welcome">
             <h1>What can I help you with?</h1>
-
-            <p>
-                Ask anything. Learn anything.
-                Explore everything.
-            </p>
-
-        </main>
-
+            <p>Ask anything. Learn anything. Explore everything.</p>
         </div>
 
-    <script src="app.js"></script>
+        <div id="messages"></div>
+
+    </main>
+
+    <footer class="chat-box">
+        <textarea
+            id="userInput"
+            placeholder="Message Biya Intelligence..."
+            rows="1">
+        </textarea>
+
+        <button id="sendBtn">Send ↑</button>
+
+        <p class="disclaimer">
+            AI responses can sometimes be incorrect.
+        </p>
+    </footer>
+
+</div>
+
+<script src="app.js"></script>
 
 </body>
 </html>
+
 
