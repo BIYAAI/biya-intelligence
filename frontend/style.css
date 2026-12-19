@@ -15,47 +15,131 @@ body {
 .container {
     max-width: 900px;
     margin: auto;
-    padding: 25px;
+    padding: 20px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
 }
 
 .header {
     display: flex;
     align-items: center;
     gap: 12px;
-    padding: 15px 0;
+    border-bottom: 1px solid #292b43;
+    padding-bottom: 18px;
 }
 
 .logo {
-    font-size: 26px;
-    color: #9274ff;
+    background: #9274ff;
+    padding: 12px;
+    border-radius: 12px;
     font-weight: bold;
 }
 
 .subtitle {
     color: #aaaac0;
-    margin-top: 8px;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+button {
+    background: #9274ff;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 12px;
+    cursor: pointer;
+}
+
+#newChat {
+    margin-left: auto;
 }
 
 .main {
-    margin-top: 100px;
+    flex: 1;
+    padding: 25px 0;
+}
+
+#welcome {
     text-align: center;
+    margin: 80px 0 40px;
 }
 
-.main h1 {
-    font-size: 32px;
-    margin-bottom: 15px;
+#welcome h1 {
+    font-size: 28px;
+    margin-bottom: 12px;
 }
 
-.main p {
+#welcome p {
     color: #aaaac0;
 }
 
+#messages {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.message {
+    padding: 14px;
+    border-radius: 14px;
+    max-width: 85%;
+    line-height: 1.6;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.user {
+    background: #383254;
+    align-self: flex-end;
+}
+
+.assistant {
+    background: #20233b;
+    align-self: flex-start;
+}
+
+.chat-box {
+    background: #191d36;
+    padding: 15px;
+    border-radius: 16px;
+    margin-top: auto;
+}
+
+textarea {
+    width: 100%;
+    background: transparent;
+    color: white;
+    border: none;
+    outline: none;
+    resize: vertical;
+    font-size: 16px;
+    min-height: 45px;
+}
+
+textarea::placeholder {
+    color: #aaaac0;
+}
+
+#sendBtn {
+    display: block;
+    margin-left: auto;
+}
+
+.disclaimer {
+    color: #999bb2;
+    font-size: 11px;
+    margin-top: 10px;
+    text-align: center;
+}
+
 @media (max-width: 600px) {
-    .main {
-        margin-top: 70px;
+    .container {
+        padding: 14px;
     }
 
-    .main h1 {
-        font-size: 26px;
+    #welcome h1 {
+        font-size: 23px;
     }
 }
+
